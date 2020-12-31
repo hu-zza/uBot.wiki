@@ -1,6 +1,6 @@
-# μBot wiki
+Welcome to μBot wiki!
 
-The one and only wiki about μBot. This will consist all the information about the hardware ([hu-zza/uBot_driver](https://github.com/hu-zza/uBot_driver)) and software ([hu-zza/uBot_PCB](https://github.com/hu-zza/uBot_PCB)) too.
+It is the one and only wiki about μBot. This will consist all the information about the hardware ([hu-zza/uBot_driver](https://github.com/hu-zza/uBot_driver)) and software ([hu-zza/uBot_PCB](https://github.com/hu-zza/uBot_PCB)) too.
 
 ## The μBot project
 
